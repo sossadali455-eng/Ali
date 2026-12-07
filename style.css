@@ -1,0 +1,69 @@
+#d1{
+    height: 550px;
+    width: 460px;
+    border-style: solid;
+    border-radius: 30px;
+    border-width: 5px;
+    margin-top: 80px;
+    margin-left: 550px;
+    background-color: #2596be;
+}
+#res{
+    width: 360px;
+    height: 80px;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 5px;
+    margin-top: 30px;
+    margin-left: 45px;
+    background-color: white;
+}
+#bts{
+    width: 360px;
+    height: 350px;
+    margin-left: 45px;
+    margin-top: 50px;
+}
+.bt1{
+    width: 75px;
+    height: 75px;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 5px;
+    float: left;
+    margin-bottom: 10px;
+    margin-left: 14px;
+    background-color: #5bc3e8;
+    box-shadow: 5px 5px 10px gray
+}
+.bt1:hover{
+    transform: scale(1.1);
+}
+
+.bt2{
+    width: 164px;
+    height: 75px;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 5px;
+    float: left;
+    margin-bottom: 10px;
+    margin-left: 14px;
+    background-color: #5bc3e8;
+    box-shadow: 5px 5px 10px gray
+}
+.bt2:hover{
+    transform: scale(1.1);
+}
+#d2{
+    margin-top: 20px;
+    margin-left: 760px;
+}
+
+h1{
+    text-align: center;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+
