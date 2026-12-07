@@ -1,0 +1,37 @@
+<!DOCTYPE HTML>
+
+<html>
+
+<head>
+  <title>calculatrice</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+    <div id="d1">
+        <input type="text" id="res" disabled>
+        <div id="bts">
+            <button onClick="verif('1')" class="bt1" ><h1>1</h1></button>
+            <button onClick="verif('2')" class="bt1" ><h1>2</h1></button>
+            <button onClick="verif('3')" class="bt1" ><h1>3</h1></button>
+            <button onClick="verif('*')" class="bt1" ><h1>*</h1></button>
+            <button onClick="verif('4')" class="bt1" ><h1>4</h1></button>
+            <button onClick="verif('5')" class="bt1" ><h1>5</h1></button>
+            <button onClick="verif('6')" class="bt1" ><h1>6</h1></button>
+            <button onClick="verif('/')" class="bt1" ><h1>/</h1></button>
+            <button onClick="verif('7')" class="bt1" ><h1>7</h1></button>
+            <button onClick="verif('8')" class="bt1" ><h1>8</h1></button>
+            <button onClick="verif('9')" class="bt1" ><h1>9</h1></button>
+            <button onClick="verif('-')" class="bt1" ><h1>-</h1></button>
+            <button onClick="verif('0')" class="bt1" ><h1>0</h1></button>
+            <button onClick="calcul()" class="bt2"><h1>=</h1></button>
+            <button onClick="verif('+')" class="bt1" ><h1>+</h1></button>
+        </div>
+    </div>
+    <div id="d2">
+        <button onClick="reset()">reset</button>
+    </div>
+</body>
+
+</html>
